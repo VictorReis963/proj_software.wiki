@@ -30,6 +30,26 @@
 
   <img width="544" height="381" alt="image" src="https://github.com/user-attachments/assets/c955b27c-772a-46c6-97da-712363579cbf" />
 
+  * Tela de login
+  
+   <img width="446" height="509" alt="image" src="https://github.com/user-attachments/assets/39d9dceb-31c4-4096-9e76-97091169b960" />
+
+   
+  <img width="424" height="548" alt="image" src="https://github.com/user-attachments/assets/622d8639-15fa-47af-a8c0-237bc61d2197" />
+
+  
+  <img width="447" height="554" alt="image" src="https://github.com/user-attachments/assets/922f5229-10d4-4e1a-bc88-cfa8f528b025" />
+
+  *  tela de cadastro caso não esteja cadastrado
+
+  
+  <img width="448" height="563" alt="image" src="https://github.com/user-attachments/assets/ff15be7b-61b2-43d6-b24e-f16213f70466" />
+  
+  
+  <img width="432" height="553" alt="image" src="https://github.com/user-attachments/assets/39fce9be-7272-498e-9fe9-8d466f70dc52" />
+
+ 
+
 
 
 
