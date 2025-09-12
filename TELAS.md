@@ -49,6 +49,17 @@
   <img width="432" height="553" alt="image" src="https://github.com/user-attachments/assets/39fce9be-7272-498e-9fe9-8d466f70dc52" />
 
  
+ * tela de cadastro de ong
+
+ 
+  <img width="465" height="533" alt="image" src="https://github.com/user-attachments/assets/319a36b6-aa44-4106-a29b-b9f65b8a797a" />
+
+  
+  <img width="474" height="557" alt="image" src="https://github.com/user-attachments/assets/f5083a4d-4b84-4b8b-95a7-7fa00b1ba235" />
+  
+  
+  <img width="465" height="564" alt="image" src="https://github.com/user-attachments/assets/53b10e7f-e36c-4511-ab05-d115f4e82207" />
+
 
 
 
