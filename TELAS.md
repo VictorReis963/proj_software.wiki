@@ -8,6 +8,9 @@
 
 *** uma tela de perfil com nome, foto, registro de atividades anteriores
    <img width="433" height="550" alt="image" src="https://github.com/user-attachments/assets/a213fc7f-3bf0-47f0-bd6d-7ef5b392ebcd" />
+   
+   <img width="433" height="558" alt="image" src="https://github.com/user-attachments/assets/e1037a86-a349-4cb6-9f10-e3adc6fbb5a3" />
+
 
 
 
