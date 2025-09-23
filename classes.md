@@ -58,4 +58,4 @@ os demais substantivos são atributos
 
 ** diagrama com os classes, metodos ou atributos
 
-<img width="1312" height="810" alt="image" src="https://github.com/user-attachments/assets/ccb711a0-48d5-4845-a0b3-1aaf9d7e15bf" />
+<img width="1250" height="810" alt="image" src="https://github.com/user-attachments/assets/897263ac-1ad2-4a6c-950f-0af8f7b2f5cb" />
