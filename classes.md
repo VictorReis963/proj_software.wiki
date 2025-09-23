@@ -54,4 +54,8 @@ os substantivos identificados no documento
 
 *LOGIN 
 
-os demais substantivos são atributos ou métodos
+os demais substantivos são atributos 
+
+** diagrama com os classes, metodos ou atributos
+
+<img width="1312" height="810" alt="image" src="https://github.com/user-attachments/assets/ccb711a0-48d5-4845-a0b3-1aaf9d7e15bf" />
