@@ -19,9 +19,6 @@ LEGENDA
 
 ### código de criação caso 1
 
-CREATE DATABASE RedeMaisSocial;
-GO
-
 USE RedeMaisSocial;
 GO
 
