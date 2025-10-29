@@ -8,5 +8,9 @@
 LEGENDA
 <img width="416" height="315" alt="image" src="https://github.com/user-attachments/assets/ead1fe75-879d-472f-9d8f-fe088a24511a" />
 
-<img width="2160" height="1297" alt="MER_REPRESENTANTE" src="https://github.com/user-attachments/assets/89ce38b2-61a8-4440-b3a7-36b987e00ed8" />
+
+<img width="2160" height="1297" alt="MER_REPRESENTANTE (1)" src="https://github.com/user-attachments/assets/ed201a73-c518-46b5-88d2-fe52e1310a1d" />
+
+### MER CASO 2 (REPRESENTANTE)
+<img width="3009" height="863" alt="MER_REP" src="https://github.com/user-attachments/assets/4c6843c6-3534-4f9a-87eb-851023fbfc78" />
 
