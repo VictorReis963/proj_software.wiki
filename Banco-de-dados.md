@@ -1,11 +1,23 @@
 ## MER (SQL SERVER)
 
+### Diagrama sequencial (2 caso- Representante)
+
+<img width="1200" height="710" alt="Untitled" src="https://github.com/user-attachments/assets/f0d4aea9-a6fc-4d06-8c94-b79c52622e70" />
+
+### diagrama de sequencia (visão do afiliado)
+<img width="1200" height="594" alt="Representante (Aprova afiliação) (1)" src="https://github.com/user-attachments/assets/27554219-eaec-4bc5-ae1e-42977292aab9" />
+
+
+
+
+
+
+
+## banco de dados
+### banco de dados criados 
 
 ### tabelas listadas (ambos os casos)
 <img width="330" height="521" alt="image" src="https://github.com/user-attachments/assets/8c7d01ab-826a-4bbd-8e1e-26031fb425cd" />
-
-
-
 
 ### MER CASO 1 (USUARIO)
 LEGENDA
