@@ -1,0 +1,9 @@
+https://www.w3schools.com/java/java_class_attributes.asp
+https://www.w3schools.com/java/java_classes.asp
+https://www.w3schools.com/java/java_encapsulation.asp
+https://docs-oracle-com.translate.goog/javase/8/docs/api/java/lang/Class.html?_x_tr_sl=en&_x_tr_tl=pt&_x_tr_hl=pt&_x_tr_pto=tc
+https://chatgpt.com/c/6910d349-1398-8327-aa01-d859bedbdf06
+https://stackoverflow.com/questions/23658239/how-to-connect-java-to-microsoft-sql-server
+https://www.reddit.com/r/javahelp/comments/nw0cdu/how_do_you_connect_an_sql_database_to_a_java
+https://www.devmedia.com.br/jdbc-tutorial/6638
+https://www.youtube.com/playlist?list=PLPIzp-E1msrZ8SDc5O5PpRTb12bOaBp8O
