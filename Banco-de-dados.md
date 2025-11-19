@@ -1,6 +1,6 @@
 
 ## MER CASO 1 (USUARIO)
-LEGENDA
+### Multiplicidade
 <img width="416" height="315" alt="image" src="https://github.com/user-attachments/assets/ead1fe75-879d-472f-9d8f-fe088a24511a" />
 
 
