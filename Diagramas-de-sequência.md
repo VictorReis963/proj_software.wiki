@@ -8,15 +8,15 @@
 ### Breve descrição
 Este diagrama modela o processo de validação e aprovação de um novo afiliado pelo sistema. Ele foca na interação do representante da ONG com o sistema.
 * RepresentanteRMS (Ator)
-     Inicia as ações (solicitar lista, abrir detalhes, aprovar/rejeitar).
+     > Inicia as ações (solicitar lista, abrir detalhes, aprovar/rejeitar).
 * TelaRepresentante (Boundary)
-     Interface de usuário; recebe comandos do ator e exibe resultados.
+     > Interface de usuário; recebe comandos do ator e exibe resultados.
 * AvaliacaoController (Controller)
-     Coordena o fluxo; recebe comandos da tela e delega ao serviço.
+     > Coordena o fluxo; recebe comandos da tela e delega ao serviço.
 * AvaliacaoService (Service)
-     Contém a lógica de negócio; coordena a busca de dados e a atualização de status.
+     > Contém a lógica de negócio; coordena a busca de dados e a atualização de status.
 * DAOs (Database)
-     Camada de persistência; responsável por interagir diretamente com o banco de dados (SQL).
+     > Camada de persistência; responsável por interagir diretamente com o banco de dados (SQL).
 
 ###Fluxo Principal
 
