@@ -33,6 +33,9 @@ Persistir o registro da decisão na tabela Validacao usando o ValidacaoDAO (reto
 
 ## Afiliado
 
+<img width="1664" height="1804" alt="diagrama_sequencia_cadastro pdf" src="https://github.com/user-attachments/assets/16f8ed26-02b7-451e-986d-9a30f69bdb04" />
+
+
 ### Breve descrição
 Este diagrama ilustra o processo completo de registro de um novo candidato no sistema, desde a entrada de dados até a criação da solicitação de afiliação.
 
