@@ -30,7 +30,6 @@ Persistir o registro da decisão na tabela Validacao usando o ValidacaoDAO (reto
 4.Atualizar o status da Afiliacao usando o AfiliacaoDAO (retorna Sucesso).
 
 5.O fluxo finaliza com uma mensagem de sucesso exibida ao Representante.
-================================================================================================================
 
 ## Afiliado
 
