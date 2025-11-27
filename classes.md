@@ -62,7 +62,7 @@ Lista dos substantivos encontrados:
 * Mensagem (avaliar p/ UI)
 
 
-## # 3.Lista Final de Classes do Caso 1
+## 3.Lista Final de Classes do Caso 1
 
 1. **Candidato**
 2. **DocumentoIdentificacao**
