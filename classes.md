@@ -244,7 +244,7 @@ Lista de substantivos encontrados na descrição do projeto:
 
 
 
-# **4. Associações entre as classes**
+## **4. Associações entre as classes**
 
 * **RepresentanteRMS —avalia→ Candidato**
 * **Candidato —possui→ PerfilVoluntario**
@@ -321,7 +321,7 @@ Lista de substantivos encontrados na descrição do projeto:
 * **Candidato 1 — 0..1 CredenciaisAcesso**
 * **Candidato 1 — 0..1 MotivoRejeicao**
 
-##7. Agregação / Composição**
+##7. **Agregação / Composição**
 
 ###  Composição
 
